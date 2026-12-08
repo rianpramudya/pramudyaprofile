@@ -38,7 +38,9 @@ const slugMap: Record<string, number> = {
   "dompet-rantau": 3,
   "portfolio-cms": 4,
   "amazon-recommendation": 5,
-  "acnescan-yolo": 6,
+  "yolov11-p2-research": 6,
+
+  "idx-stock-dashboard": 7,
 };
 
 function tp(index: number, field: string, fallback: string): string {
@@ -113,12 +115,12 @@ const sortedProjects = [...projects].sort((a, b) => {
           const dictIdx = slugMap[project.slug] || i + 1;
           const isFeatured = dictIdx === 1 || dictIdx === 2;
           const img = resolveImg(project.images?.[0] || project.image);
-          const catColor = catColors[project.category] || "var(--v)";
+          const catColor = catColors[ts(project.categoryKey)] || "var(--v)";
           const indexNum = String(dictIdx).padStart(2, "0");
           const status = getStatus(project);
-          const title = tp(dictIdx, "title", project.title);
-          const desc = tp(dictIdx, "desc", project.description);
-          const highlights = tpHighlights(dictIdx, project.highlights || []);
+          const title = tp(dictIdx, "title", ts(project.titleKey));
+          const desc = tp(dictIdx, "desc", ts(project.descKey));
+          const highlights = tpHighlights(dictIdx, project.highlightKeys.map(ts));
           const techList = (project.techStack || []).map((t) =>
             String(t).toUpperCase(),
           );
@@ -167,12 +169,13 @@ const sortedProjects = [...projects].sort((a, b) => {
                   <div class="case-body">
                     <div class="case-meta">
                       <span class="case-year">// {project.year}</span>
-                      {project.category && (
+                      {project.categoryKey && (
                         <span
                           class="case-category-pill"
+                          data-i18n={project.categoryKey}
                           style={`color: ${catColor}; border-color: ${catColor};`}
                         >
-                          {project.category}
+                          {ts(project.categoryKey)}
                         </span>
                       )}
                     </div>
@@ -216,7 +219,7 @@ const sortedProjects = [...projects].sort((a, b) => {
 
                 <div class="case-footer">
                   <div class="case-links">
-                    {project.demoUrl && (
+                    {"demoUrl" in project && typeof project.demoUrl === "string" && project.demoUrl && (
                       <a
                         href={project.demoUrl}
                         target="_blank"
@@ -318,7 +321,14 @@ const sortedProjects = [...projects].sort((a, b) => {
 
 <div
   id="projects-data-export"
-  data-projects={JSON.stringify(projects)}
+  data-projects={JSON.stringify(projects.map(project => ({
+    ...project,
+    title: ts(project.titleKey),
+    description: ts(project.descKey),
+    longDescription: ts(project.longDescKey),
+    category: project.categoryKey,
+    highlights: project.highlightKeys.map(ts),
+  })))}
   data-baseurl={baseUrl}
   style="display:none;"
 >

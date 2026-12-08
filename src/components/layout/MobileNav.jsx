@@ -36,7 +36,7 @@ const getNavHref = (href) => {
 export default function MobileNav() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [lang, setLangState] = useState(() => getLang());
+  const [lang, setLangState] = useState("id");
   const [theme, setThemeState] = useState("dark");
 
   const navRef = useRef(null);
@@ -50,8 +50,8 @@ export default function MobileNav() {
   useEffect(() => {
     setLangState(getLang());
 
-    const handleLangChange = (e) => {
-      setLangState(e.detail);
+    const handleLangChange = () => {
+      setLangState(getLang());
     };
     window.addEventListener("langchange", handleLangChange);
     return () => window.removeEventListener("langchange", handleLangChange);

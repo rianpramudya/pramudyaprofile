@@ -2,12 +2,12 @@ import type { SiteConfig, NavItem, SocialLink } from '@/types';
 
 export const site: SiteConfig = {
   name: 'Rian Pramudya Amanda',
-  title: 'Rian Pramudya Amanda | Full Stack Developer & AI Enthusiast',
-  description: 'Mahasiswa Informatika Telkom University yang berfokus pada Full-stack Web Development, Machine Learning, dan Generative AI. Membangun solusi teknologi yang inovatif dan efisien.',
+  title: 'Rian Pramudya Amanda | Software Engineer | Data Science & Artificial Intelligence',
+  description: 'Lulusan Informatika Telkom University. Mengembangkan perangkat lunak full-stack, dashboard analitik, dan model computer vision.',
   email: 'pramudya.career@gmail.com',
   linkedin: 'https://www.linkedin.com/in/rianpramudyaamanda',
   github: 'https://github.com/rianpramudya',
-  url: 'https://rianpramudya.dev',
+  url: 'https://rianpramudya.github.io/pramudyaprofile',
 };
 
 // Navigation pakai key untuk i18n, bukan string hardcoded

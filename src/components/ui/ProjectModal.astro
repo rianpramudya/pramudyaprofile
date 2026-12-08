@@ -146,7 +146,9 @@
 
   const slugMap: Record<string, number> = {
     "website-pemerintahan-subang": 1, "astra-logistic-tracking": 2, "dompet-rantau": 3,
-    "portfolio-cms": 4, "amazon-recommendation": 5, "acnescan-yolo": 6,
+    "portfolio-cms": 4, "amazon-recommendation": 5, "yolov11-p2-research": 6,
+
+    "idx-stock-dashboard": 7,
   };
 
   const modal = document.getElementById("project-modal") as HTMLDivElement | null;
@@ -298,12 +300,12 @@
     const dictIdx = slugMap[project.slug] || 0;
     const title = dictIdx ? t("project" + dictIdx + ".title") : project.title;
     let desc = dictIdx ? t("project" + dictIdx + ".longDesc") : project.longDescription;
-    if (!desc || desc.includes("project") || desc === "project" + dictIdx + ".longDesc") {
+    if (!desc || desc === "project" + dictIdx + ".longDesc") {
       desc = dictIdx ? t("project" + dictIdx + ".desc") : project.description;
     }
-    if (!desc || desc.includes("project")) desc = project.description;
+    if (!desc || desc === "project" + dictIdx + ".desc") desc = project.description;
 
-    titleEl.textContent = title; categoryEl.textContent = project.category || "";
+    titleEl.textContent = title; categoryEl.textContent = project.category ? t(project.category) : "";
     yearTextEl.textContent = project.year || ""; descEl.textContent = desc;
 
     if (githubTextEl) {

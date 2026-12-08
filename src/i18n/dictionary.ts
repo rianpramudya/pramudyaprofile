@@ -1,5 +1,46 @@
 export const dictionary = {
   id: {
+    "about.heading.first": "REKAYASA PERANGKAT LUNAK",
+    "about.heading.second": "DAN DATA",
+    "about.intro": "Saya <strong>Rian Pramudya Amanda</strong>, lulusan Informatika <strong>Telkom University</strong> dengan peminatan Data Science and Intelligent Systems.",
+    "about.focus": "Saya membangun aplikasi full-stack, dashboard operasional, dan model computer vision.",
+    "about.projectsLink": "Lihat proyek pilihan ↗",
+    "about.tabs.label": "Kategori riwayat",
+    "about.tabs.experience": "Pengalaman",
+    "about.tabs.education": "Pendidikan",
+    "about.tabs.certificates": "Sertifikat",
+    "timeline.training": "Pelatihan",
+    "timeline.language": "Tes Bahasa Inggris",
+    "timeline.training1.title": "Pelatihan Machine Learning dan AI",
+    "timeline.training1.company": "AWS Skill Builder · Microsoft",
+    "timeline.training1.period": "Juni 2025–Oktober 2026",
+    "timeline.training1.desc1": "Fundamentals of Machine Learning and Artificial Intelligence — AWS Skill Builder, sertifikat penyelesaian, Oktober 2026.",
+    "timeline.training1.desc2": "Official Practice Question Set: AWS Certified AI Practitioner (AIF-C01) — AWS Skill Builder, sertifikat penyelesaian, Oktober 2026.",
+    "timeline.training1.desc3": "Preparation Course for Azure AI Fundamentals (AI-900) — Microsoft, penyelesaian kursus, Juni 2025. ID kredensial: a478288b.",
+    "timeline.language1.title": "Hasil Tes Bahasa Inggris",
+    "timeline.language1.company": "Central Course · Telkom University Language Center",
+    "timeline.language1.period": "Juni–September 2026",
+    "timeline.language1.desc1": "TOEFL Prediction Test: 640 — Central Course, September 2026. ID kredensial: 2609312828.",
+    "timeline.language1.desc2": "EPrT: 467 — Telkom University Language Center, Juni 2026. ID kredensial: 33125/SPI3-F/BHS/2026.",
+    "skills.lvl.unrated": "Belum dinilai",
+    "projects.category.research": "Riset Tugas Akhir / Computer Vision",
+    "projects.category.analytics": "Pengembangan Web / Analisis Data",
+
+
+
+
+
+
+
+
+    "project7.title": "Dashboard Pemantauan Saham IDX",
+    "project7.desc": "Dashboard 15 saham unggulan IDX dengan Next.js, TypeScript, Chart.js, dan data Yahoo Finance; dikembangkan bersama tim beranggotakan empat orang.",
+    "project7.longDesc": "Bersama tim beranggotakan empat orang, mengembangkan dashboard untuk menampilkan tren harga, volume perdagangan, dan distribusi sektor 15 saham unggulan IDX. Mengintegrasikan data Yahoo Finance, grafik Chart.js, filter rentang waktu, pencarian saham, dan kartu KPI menggunakan Next.js, TypeScript, dan Tailwind CSS. Aplikasi di-deploy ke Vercel.",
+    "project7.highlight1": "Kolaborasi dalam tim beranggotakan empat orang",
+    "project7.highlight2": "Data Yahoo Finance untuk 15 saham unggulan IDX",
+    "project7.highlight3": "Grafik harga, volume perdagangan, dan distribusi sektor",
+    "project7.highlight4": "Filter rentang waktu, pencarian saham, dan kartu KPI",
+    "project7.highlight5": "Next.js, TypeScript, Tailwind CSS, Chart.js; deployment Vercel",
     // Navigation
     "nav.home": "Beranda",
     "nav.about": "Tentang",
@@ -8,12 +49,12 @@ export const dictionary = {
     "nav.contact": "Kontak",
 
     // Contact Form Extra (hardcoded texts)
-    "contact.info.uptime": "SYSTEM_UPTIME",
-    "contact.info.uptimeValue": "99.9%",
-    "contact.info.geo": "GEO_LOC",
-    "contact.info.geoValue": "06°54'S 107°36'E (BDO)",
-    "contact.info.encryption": "ENCRYPTION",
-    "contact.info.encryptionValue": "AES-256",
+    "contact.info.uptime": "CAKUPAN_PLATFORM",
+    "contact.info.uptimeValue": "60 instansi",
+    "contact.info.geo": "PENDIDIKAN",
+    "contact.info.geoValue": "Telkom University · 2022–2026",
+    "contact.info.encryption": "PEMINATAN",
+    "contact.info.encryptionValue": "Data Science & Intelligent Systems",
     "contact.info.primaryContact": "PRIMARY_CONTACT",
     "contact.info.directLine": "DIRECT_LINE",
     "contact.copySuccess": "ADDRESS_COPIED!",
@@ -56,21 +97,14 @@ export const dictionary = {
     // Hero
     "hero.sysTag": "PORTFOLIO_SYS // V2.0 // ONLINE",
     "hero.rolePrefix": "$ role::",
-    "hero.roles": [
-      "Full Stack Developer",
-      "Machine Learning Engineer",
-      "Deep Learning Engineer",
-      "Generative AI Enthusiast",
-      "Computer Vision Engineer",
-      "UI/UX Designer",
-    ],
+    "hero.roles": ["Software Engineer", "Full-Stack Developer", "Data Science & AI", "Computer Vision"],
     "hero.desc":
-      "Mahasiswa Informatika Telkom University yang membangun solusi digital inovatif di bidang Full-stack Web Development, Machine Learning, dan Generative AI. Kode yang bersih, sistem yang efisien, dan dampak yang nyata.",
+      "Lulusan Informatika Telkom University dengan peminatan Data Science and Intelligent Systems. Mengembangkan aplikasi full-stack, API, dashboard analitik, dan model deteksi objek.",
     "hero.ctaPrimary": "→ Lihat Proyek",
     "hero.ctaSecondary": "Hubungi Saya",
-    "hero.stats.projects": "Proyek Selesai",
-    "hero.stats.experience": "Tahun Pengalaman",
-    "hero.stats.stack": "Tech Stack",
+    "hero.stats.projects": "Instansi Dilayani",
+    "hero.stats.experience": "IPK / 4,00",
+    "hero.stats.stack": "mAP@0.5 Riset",
     "hero.uptime": "UPTIME //",
     "hero.scroll": "Scroll",
 
@@ -80,52 +114,52 @@ export const dictionary = {
     "terminal.status": "$ status --check",
     "terminal.statusOut": "available_for_work: true",
     "terminal.stack": "$ stack --top 3",
-    "terminal.stackOut": "laravel · python · generative_ai",
+    "terminal.stackOut": "python · laravel · fastapi",
     "terminal.focus": "$ focus",
     "terminal.focusOut":
-      "fullstack · machine_learning · gen_ai · deep_learning",
+      "software_engineering · data_science · computer_vision",
 
     // About
     "about.eyebrow": "Tentang Saya",
-    "about.title": "Mengubah Ide<br>Menjadi Solusi Digital",
+    "about.title": "Rekayasa Perangkat Lunak<br>dan Data",
     "about.p1":
-      "Saya adalah <strong>Rian Pramudya Amanda</strong>, mahasiswa Informatika Telkom University yang berfokus pada pengembangan <strong>Machine Learning</strong>, <strong>Full-stack Web Development</strong>, dan ekosistem <strong>Generative AI</strong>.",
+      "Saya <strong>Rian Pramudya Amanda</strong>, lulusan S1 Informatika <strong>Telkom University</strong> (2022–2026) dengan IPK <strong>3,49/4,00</strong> dan peminatan Data Science and Intelligent Systems (DSIS).",
     "about.p2":
-      "Berkomitmen untuk terus belajar dan membangun solusi teknologi yang inovatif, efisien, serta berdampak nyata. Setiap proyek adalah kesempatan untuk memecahkan masalah dengan pendekatan yang tepat dan terstruktur.",
+      "Saya mengembangkan aplikasi full-stack, arsitektur sistem, REST API, dan dashboard analitik. Dalam proyek Astra, saya memimpin perencanaan teknis dan pengembangan sistem pelacakan aset serta simulasi penataan kontainer 3D.",
     "about.p3":
-      "Saat ini aktif sebagai <strong>FullStack Web Developer</strong> di Diskominfo Kabupaten Subang — membangun ekosistem digital terintegrasi untuk 60 instansi pemerintahan.",
+      "Pada Juni–September 2025, saya magang di <strong>Diskominfo Kabupaten Subang</strong> dan memimpin pengembangan platform untuk 30 kecamatan, 30 OPD, dan portal kabupaten. Riset Tugas Akhir saya mengembangkan <strong>YOLOv11-P2</strong> untuk mendeteksi dan menghitung lesi jerawat.",
 
     // Timeline / Experience
     "timeline.work": "Pekerjaan",
     "timeline.org": "Organisasi",
     "timeline.edu": "Pendidikan",
-    "timeline.job1.title": "FullStack Web Developer",
+    "timeline.job1.title": "Full-Stack Web Developer Intern",
     "timeline.job1.company": "Diskominfo Kabupaten Subang",
-    "timeline.job1.period": "Juni 2025 - September 2025",
+    "timeline.job1.period": "Juni–September 2025",
     "timeline.job1.desc1":
-      "Membangun arsitektur ekosistem digital terintegrasi berskala besar untuk mendukung program digitalisasi Pemerintah Kabupaten Subang",
+      "Memimpin pengembangan platform Laravel 11 dan Tailwind CSS untuk 30 kecamatan, 30 OPD, dan portal kabupaten.",
     "timeline.job1.desc2":
-      "Mengembangkan platform terpusat yang memfasilitasi pembuatan dan pengelolaan website mandiri bagi 30 Kecamatan dan 30 OPD",
+      "Merancang arsitektur multi-tenant dan CMS terpusat agar setiap instansi dapat mengelola kontennya secara mandiri.",
     "timeline.job1.desc3":
-      "Mengoptimalkan aksesibilitas informasi publik melalui integrasi portal profil utama kabupaten yang responsif dan efisien",
-    "timeline.org1.title": "Media Informasi dan Komunikasi",
-    "timeline.org1.company": "HIMA IF Telkom University",
+      "Mengembangkan komponen full-stack dan mengintegrasikan konten database dengan antarmuka publik responsif.",
+    "timeline.org1.title": "Staf Media Informasi dan Komunikasi",
+    "timeline.org1.company": "HIMA IF, Telkom University",
     "timeline.org1.period": "2024 - 2026",
     "timeline.org1.desc1":
-      "Merancang dan mengelola aset visual konten media sosial HIMA IF menggunakan Figma untuk menjaga standar branding digital",
+      "Merancang dan mengelola konten visual menggunakan Figma.",
     "timeline.org1.desc2":
-      "Mengelola identitas visual digital himpunan guna meningkatkan engagement audiens dan profesionalisme platform komunikasi",
+      "Menjaga konsistensi identitas visual pada kanal komunikasi digital himpunan.",
     "timeline.org1.desc3":
-      "Membangun kemitraan strategis dengan pihak internal maupun eksternal untuk mendukung keberhasilan program kerja strategis",
-    "timeline.edu1.title": "Mahasiswa S1 Informatika",
+      "Berkoordinasi dengan pihak internal dan eksternal untuk mendukung program serta kegiatan komunikasi himpunan.",
+    "timeline.edu1.title": "Lulusan S1 Informatika",
     "timeline.edu1.company": "Telkom University",
-    "timeline.edu1.period": "2022 - 2026 (Expected)",
+    "timeline.edu1.period": "2022–2026",
     "timeline.edu1.desc1":
-      "Mempertahankan standar prestasi akademik tinggi dengan fokus mendalam pada Informatika dan pengembangan perangkat lunak",
+      "IPK 3,49/4,00.",
     "timeline.edu1.desc2":
-      "Meningkatkan kompetensi profesional secara proaktif melalui penguasaan teknologi mutakhir (Laravel 11, Computer Vision)",
+      "Peminatan Data Science and Intelligent Systems (DSIS).",
     "timeline.edu1.desc3":
-      "Terlibat dalam berbagai proyek praktis untuk mengasah soft skills dan kemampuan adaptasi di industri teknologi",
+      "Tugas Akhir: Sistem Deteksi dan Penghitungan Otomatis Lesi Acne Vulgaris Remaja pada Citra Wajah Menggunakan Model Deteksi Objek YOLOv11.",
 
     // Skills
     "skills.eyebrow": "Skills",
@@ -148,7 +182,7 @@ export const dictionary = {
     "projects.title": "Proyek Unggulan",
     "projects.pageTitle": "Proyek Unggulan Saya",
     "projects.subtitle":
-      "Kumpulan proyek terbaik yang mencakup pengembangan web full-stack, machine learning, dan computer vision. Setiap proyek adalah hasil dedikasi penuh untuk solusi yang inovatif.",
+      "Proyek pengembangan web, analisis data, sistem rekomendasi, dan deteksi objek, termasuk riset Tugas Akhir YOLOv11-P2.",
     "projects.featured": "Featured",
     "projects.viewGithub": "Lihat di GitHub →",
     "projects.viewGithubShort": "GitHub →",
@@ -161,32 +195,32 @@ export const dictionary = {
     "projects.category.cv": "Machine Learning / Computer Vision",
 
     // Project 1
-    "project1.title": "Website Pemerintahan Subang — 60 Instansi",
+    "project1.title": "Platform Web Pemerintah Kabupaten Subang",
     "project1.desc":
-      "Portal web pemerintahan terintegrasi berskala besar menaungi 60 instansi menggunakan Laravel 11 dan Tailwind CSS, dengan integrasi Generative AI untuk akselerasi development.",
+      "Platform Laravel 11 dan Tailwind CSS untuk 30 kecamatan, 30 OPD, dan portal kabupaten dengan CMS terpusat.",
     "project1.longDesc":
-      "Memimpin pengembangan arsitektur portal web pemerintahan terintegrasi berskala besar yang menaungi 60 instansi (30 website Kecamatan dan 30 website OPD) menggunakan Laravel 11 dan Tailwind CSS.",
+      "Sebagai Full-Stack Web Developer Intern di Diskominfo Kabupaten Subang (Juni–September 2025), saya memimpin pengembangan platform web pemerintahan. Saya merancang arsitektur multi-tenant dan CMS terpusat agar setiap instansi dapat mengelola kontennya secara mandiri, serta mengintegrasikan konten berbasis database ke antarmuka publik responsif.",
     "project1.highlight1":
-      "Arsitektur portal terintegrasi untuk 60 instansi pemerintahan",
+      "30 kecamatan dan 30 OPD",
     "project1.highlight2":
-      "30 website Kecamatan + 30 website OPD dalam satu ekosistem",
+      "Portal utama Kabupaten Subang",
     "project1.highlight3":
-      "Integrasi Generative AI untuk akselerasi development",
-    "project1.highlight4": "Sistem keamanan berstandar pemerintahan",
-    "project1.highlight5": "UI/UX responsif dan intuitif untuk masyarakat luas",
+      "Arsitektur multi-tenant",
+    "project1.highlight4": "CMS terpusat dengan pengelolaan mandiri per instansi",
+    "project1.highlight5": "Konten berbasis database dan antarmuka publik responsif",
 
     // Project 2
-    "project2.title": "Astra Logistic & Asset Tracking System",
+    "project2.title": "Astra Logistics & Asset Tracking System",
     "project2.desc":
-      "Sistem manajemen logistik dengan backend RESTful API berkinerja tinggi, simulasi 3D interaktif Three.js, dan dashboard analitik real-time menggunakan SvelteKit.",
+      "Sistem manajemen aset dan pelacakan logistik dengan REST API, dashboard operasional SvelteKit, dan simulasi kontainer 3D.",
     "project2.longDesc":
-      "Mengembangkan arsitektur backend RESTful API berkinerja tinggi menggunakan FastAPI dan SQLAlchemy (PostgreSQL) untuk manajemen data logistik jutaan aset.",
+      "Sebagai Project Lead & Full-Stack Software Engineer, saya memimpin perencanaan teknis, arsitektur, design system, arah implementasi, dan koordinasi tim. Saya membangun REST API dengan FastAPI, SQLAlchemy, dan PostgreSQL; dashboard SvelteKit untuk KPI operasional; serta simulasi penataan kontainer menggunakan Three.js.",
     "project2.highlight1":
-      "Backend RESTful API berkinerja tinggi dengan FastAPI",
-    "project2.highlight2": "Simulasi 3D interaktif menggunakan Three.js",
-    "project2.highlight3": "Manajemen data logistik jutaan aset",
-    "project2.highlight4": "Pelacakan status pergerakan aset real-time",
-    "project2.highlight5": "Dashboard analitik real-time dengan SvelteKit",
+      "Project Lead: arsitektur, perencanaan teknis, dan koordinasi tim",
+    "project2.highlight2": "REST API: FastAPI, SQLAlchemy, dan PostgreSQL",
+    "project2.highlight3": "Manajemen aset, pelacakan logistik, dan riwayat aktivitas",
+    "project2.highlight4": "Dashboard SvelteKit: KPI, pengiriman, utilisasi kontainer, dan anomali",
+    "project2.highlight5": "Simulasi penataan kontainer 3D menggunakan Three.js",
 
     // Project 3
     "project3.title": "Dompet Rantau",
@@ -197,59 +231,59 @@ export const dictionary = {
     "project3.highlight1": "Pelacakan arus kas pemasukan & pengeluaran",
     "project3.highlight2": "Sistem alokasi multi-kantong (pocket system)",
     "project3.highlight3": "Kalkulator tagihan otomatis",
-    "project3.highlight4": "Laporan keuangan komprehensif dalam format PDF",
+    "project3.highlight4": "Laporan keuangan dalam format PDF",
     "project3.highlight5": "Desain khusus untuk mahasiswa perantau",
 
     // Project 4
     "project4.title": "Portfolio Pribadi dengan CMS Kustom",
     "project4.desc":
-      "Platform personal branding dinamis terintegrasi dengan CMS kustom menggunakan Laravel 11 dan Tailwind CSS, dilengkapi Admin Panel dan generator dokumen otomatis.",
+      "Portofolio berbasis Laravel 11 dan Tailwind CSS dengan CMS, panel admin, dan pembuatan dokumen PDF.",
     "project4.longDesc":
-      "Merancang platform personal branding dinamis terintegrasi dengan Content Management System (CMS) kustom menggunakan Laravel 11 dan Tailwind CSS.",
-    "project4.highlight1": "CMS kustom untuk manajemen konten real-time",
+      "Mengembangkan portofolio dengan CMS untuk mengelola konten, panel admin, serta generator CV dan surat lamaran dalam format PDF.",
+    "project4.highlight1": "CMS untuk pengelolaan konten",
     "project4.highlight2": "Admin Panel lengkap dengan sistem inbox",
     "project4.highlight3": "Generator CV otomatis (format ATS & Kreatif)",
     "project4.highlight4": "Generator Surat Lamaran dalam format PDF",
-    "project4.highlight5": "Personal branding yang dinamis",
+    "project4.highlight5": "Halaman profil dan portofolio",
 
     // Project 5
-    "project5.title": "Amazon Electronics RecSys",
+    "project5.title": "Amazon Electronics Recommendation System",
     "project5.desc":
-      "Sistem rekomendasi produk menggunakan Truncated SVD, K-Means clustering 10 profil, dan dashboard analitik Streamlit interaktif.",
+      "Rekomendasi produk dari data ulasan Amazon menggunakan Truncated SVD, K-Means, dan popularitas produk dalam klaster.",
     "project5.longDesc":
-      "Memproses dan membersihkan dataset ulasan produk Amazon berskala besar, mengimplementasikan Truncated SVD untuk mereduksi dimensi matriks user-item menjadi 50 fitur laten.",
-    "project5.highlight1": "Truncated SVD untuk reduksi dimensi data sparsity",
+      "Memproses data ulasan Amazon, mereduksi matriks user-item menjadi 50 fitur laten dengan Truncated SVD, dan mengelompokkan pengguna ke 10 kelompok minat dengan K-Means. Rekomendasi berbasis popularitas dalam klaster dievaluasi menggunakan validasi silang lima lipatan, precision, recall, dan F1-score. Dashboard Streamlit dan Plotly menampilkan segmen pengguna, rekomendasi, dan hasil evaluasi.",
+    "project5.highlight1": "Truncated SVD: 50 fitur laten",
     "project5.highlight2": "K-Means clustering dengan 10 profil minat pengguna",
-    "project5.highlight3": "5-Fold Cross Validation untuk evaluasi model",
+    "project5.highlight3": "Validasi silang lima lipatan: precision, recall, F1-score",
     "project5.highlight4":
       "Dashboard analitik interaktif dengan Streamlit & Plotly",
     "project5.highlight5": "Rekomendasi produk berbasis popularitas klaster",
 
     // Project 6
-    "project6.title": "AcneScan — YOLOv11",
+    "project6.title": "YOLOv11-P2 — Deteksi dan Penghitungan Lesi Jerawat",
     "project6.desc":
-      "Sistem deteksi lesi jerawat berbasis YOLOv11 dengan teknik SAHI untuk citra resolusi tinggi dan antarmuka web Streamlit yang intuitif.",
+      "Riset Tugas Akhir dengan head P2 untuk deteksi objek kecil: 59,7% mAP@0.5 dan MAE 3,49 lesi per citra.",
     "project6.longDesc":
-      "Membangun pipeline deteksi objek dari hulu ke hilir menggunakan YOLOv11m untuk klasifikasi lesi jerawat aktif dengan tingkat presisi yang akurat.",
-    "project6.highlight1": "Pipeline deteksi objek end-to-end dengan YOLOv11m",
+      "Mengembangkan YOLOv11 dengan head deteksi P2 beresolusi tinggi untuk tujuh kategori morfologis lesi jerawat. Pipeline pelatihan mencakup 1.052 citra wajah, prapemrosesan, pembagian data terstratifikasi berdasarkan kepadatan lesi, augmentasi, dan pelatihan progresif dengan layer freezing serta penjadwalan learning rate. Eksperimen arsitektur dan optimizer menghasilkan 59,7% mAP@0.5 dan MAE penghitungan 3,49 lesi per citra.",
+    "project6.highlight1": "Head P2 beresolusi tinggi untuk objek kecil",
     "project6.highlight2":
-      "Teknik SAHI untuk deteksi objek kecil pada citra resolusi tinggi",
-    "project6.highlight3": "Antarmuka web Streamlit untuk pengguna non-teknis",
+      "Tujuh kategori morfologis lesi jerawat",
+    "project6.highlight3": "1.052 citra wajah dan pembagian data berdasarkan kepadatan lesi",
     "project6.highlight4":
-      "Sistem penyimpanan SQLite untuk metadata dan statistik",
-    "project6.highlight5": "Optimasi hyperparameter dan augmentasi citra",
+      "Pelatihan progresif, layer freezing, dan penjadwalan learning rate",
+    "project6.highlight5": "59,7% mAP@0.5; MAE 3,49 lesi per citra",
 
     // Contact
     "contact.eyebrow": "Kontak",
     "contact.title": "Mari Berkolaborasi",
     "contact.pageTitle": "Mari Berkolaborasi Bersama",
     "contact.desc":
-      "Punya ide proyek menarik atau ingin berdiskusi tentang teknologi? Saya terbuka untuk kolaborasi, freelance, dan kesempatan berharga lainnya.",
+      "Hubungi saya untuk membahas pengembangan perangkat lunak, proyek data, atau kesempatan kerja.",
     "contact.email": "Email",
     "contact.linkedin": "LinkedIn",
     "contact.github": "GitHub",
-    "contact.response": "Response Time",
-    "contact.responseTime": "Biasanya 1–2 hari kerja",
+    "contact.response": "Kanal Kontak",
+    "contact.responseTime": "Email",
     "contact.copy": "Copy",
     "contact.copied": "Copied!",
     "contact.nameLabel": "Nama Lengkap",
@@ -265,8 +299,8 @@ export const dictionary = {
     "contact.successDesc":
       "Terima kasih telah menghubungi saya. Saya akan membalas secepat mungkin.",
     "contact.sendAnother": "Kirim Pesan Lain",
-    "contact.responseTitle": "Respons Cepat",
-    "contact.responseDesc": "Biasanya membalas dalam 1-2 hari",
+    "contact.responseTitle": "Diskusi Proyek",
+    "contact.responseDesc": "Kirim detail kebutuhan melalui email.",
     "contact.sending": "Mengirim...",
     "contact.error.emptyName": "Nama tidak boleh kosong atau hanya spasi.",
     "contact.error.emptyMessage": "Pesan tidak boleh kosong atau hanya spasi.",
@@ -284,7 +318,7 @@ export const dictionary = {
     "footer.ctaLine1": "Mari Wujudkan",
     "footer.ctaHighlight": "Ide Anda",
     "footer.ctaDesc":
-      "Punya proyek menarik? Saya siap berkolaborasi untuk membangun solusi yang berdampak.",
+      "Terbuka untuk berdiskusi tentang pengembangan perangkat lunak, analisis data, dan AI.",
     "footer.ctaButton": "Mulai Diskusi",
     "footer.viewGithub": "Lihat GitHub",
     "footer.navigation": "Navigasi",
@@ -292,7 +326,7 @@ export const dictionary = {
     // NEW: Footer Ekstra
     "footer.status": "STATUS_SISTEM / TERSEDIA",
     "footer.brandDesc":
-      "Mahasiswa Informatika Telkom University yang berfokus pada Full-stack Web Development, Machine Learning, dan Generative AI. Membangun solusi teknologi yang inovatif dan efisien.",
+      "Lulusan Informatika Telkom University. Mengembangkan perangkat lunak full-stack, dashboard analitik, dan model computer vision.",
     "footer.timeLabel": "WAKTU_SISTEM:",
 
     "availability.available": "Available for work",
@@ -334,6 +368,47 @@ export const dictionary = {
   },
 
   en: {
+    "about.heading.first": "SOFTWARE ENGINEERING",
+    "about.heading.second": "AND DATA",
+    "about.intro": "I am <strong>Rian Pramudya Amanda</strong>, an Informatics graduate from <strong>Telkom University</strong>, specializing in Data Science and Intelligent Systems.",
+    "about.focus": "I build full-stack applications, operational dashboards, and computer vision models.",
+    "about.projectsLink": "View selected projects ↗",
+    "about.tabs.label": "Background categories",
+    "about.tabs.experience": "Experience",
+    "about.tabs.education": "Education",
+    "about.tabs.certificates": "Certificates",
+    "timeline.training": "Training",
+    "timeline.language": "English Proficiency",
+    "timeline.training1.title": "Machine Learning and AI Training",
+    "timeline.training1.company": "AWS Skill Builder · Microsoft",
+    "timeline.training1.period": "June 2025–October 2026",
+    "timeline.training1.desc1": "Fundamentals of Machine Learning and Artificial Intelligence — AWS Skill Builder, certificate of completion, October 2026.",
+    "timeline.training1.desc2": "Official Practice Question Set: AWS Certified AI Practitioner (AIF-C01) — AWS Skill Builder, certificate of completion, October 2026.",
+    "timeline.training1.desc3": "Preparation Course for Azure AI Fundamentals (AI-900) — Microsoft, course completion, June 2025. Credential ID: a478288b.",
+    "timeline.language1.title": "English Test Results",
+    "timeline.language1.company": "Central Course · Telkom University Language Center",
+    "timeline.language1.period": "June–September 2026",
+    "timeline.language1.desc1": "TOEFL Prediction Test: 640 — Central Course, September 2026. Credential ID: 2609312828.",
+    "timeline.language1.desc2": "EPrT: 467 — Telkom University Language Center, June 2026. Credential ID: 33125/SPI3-F/BHS/2026.",
+    "skills.lvl.unrated": "Not rated",
+    "projects.category.research": "Undergraduate Research / Computer Vision",
+    "projects.category.analytics": "Web Development / Data Analytics",
+
+
+
+
+
+
+
+
+    "project7.title": "IDX Stock Monitoring Dashboard",
+    "project7.desc": "A dashboard for 15 IDX blue-chip stocks using Next.js, TypeScript, Chart.js, and Yahoo Finance data, co-developed in a four-person team.",
+    "project7.longDesc": "Co-developed a dashboard in a four-person team to visualize price trends, trading volume, and sector distribution across 15 IDX blue-chip stocks. Integrated Yahoo Finance data, Chart.js visualizations, time-range filters, stock search, and KPI cards using Next.js, TypeScript, and Tailwind CSS. Deployed the application on Vercel.",
+    "project7.highlight1": "Co-developed in a four-person team",
+    "project7.highlight2": "Yahoo Finance data for 15 IDX blue-chip stocks",
+    "project7.highlight3": "Charts for prices, trading volume, and sector distribution",
+    "project7.highlight4": "Time-range filters, stock search, and KPI cards",
+    "project7.highlight5": "Next.js, TypeScript, Tailwind CSS, Chart.js; Vercel deployment",
     "nav.home": "Home",
     "nav.about": "About",
     "nav.skills": "Skills",
@@ -341,12 +416,12 @@ export const dictionary = {
     "nav.contact": "Contact",
 
     // Contact Form Extra (hardcoded texts)
-    "contact.info.uptime": "SYSTEM_UPTIME",
-    "contact.info.uptimeValue": "99.9%",
-    "contact.info.geo": "GEO_LOC",
-    "contact.info.geoValue": "06°54'S 107°36'E (BDO)",
-    "contact.info.encryption": "ENCRYPTION",
-    "contact.info.encryptionValue": "AES-256",
+    "contact.info.uptime": "PLATFORM_SCOPE",
+    "contact.info.uptimeValue": "60 institutions",
+    "contact.info.geo": "EDUCATION",
+    "contact.info.geoValue": "Telkom University · 2022–2026",
+    "contact.info.encryption": "SPECIALIZATION",
+    "contact.info.encryptionValue": "Data Science & Intelligent Systems",
     "contact.info.primaryContact": "PRIMARY_CONTACT",
     "contact.info.directLine": "DIRECT_LINE",
     "contact.copySuccess": "ADDRESS_COPIED!",
@@ -387,20 +462,14 @@ export const dictionary = {
 
     "hero.sysTag": "PORTFOLIO_SYS // V2.0 // ONLINE",
     "hero.rolePrefix": "$ role::",
-    "hero.roles": [
-      "Full Stack Developer",
-      "Machine Learning Engineer",
-      "Generative AI Enthusiast",
-      "Computer Vision Engineer",
-      "UI/UX Designer",
-    ],
+    "hero.roles": ["Software Engineer", "Full-Stack Developer", "Data Science & AI", "Computer Vision"],
     "hero.desc":
-      "Informatics student at Telkom University building innovative digital solutions in Full-stack Web Development, Machine Learning, and Generative AI. Clean code, efficient systems, real impact.",
+      "Informatics graduate from Telkom University, specializing in Data Science and Intelligent Systems. I develop full-stack applications, APIs, analytics dashboards, and object detection models.",
     "hero.ctaPrimary": "→ View Projects",
     "hero.ctaSecondary": "Contact Me",
-    "hero.stats.projects": "Projects Completed",
-    "hero.stats.experience": "Years Experience",
-    "hero.stats.stack": "Tech Stack",
+    "hero.stats.projects": "Institutions Served",
+    "hero.stats.experience": "GPA / 4.00",
+    "hero.stats.stack": "Research mAP@0.5",
     "hero.uptime": "UPTIME //",
     "hero.scroll": "Scroll",
 
@@ -409,50 +478,50 @@ export const dictionary = {
     "terminal.status": "$ status --check",
     "terminal.statusOut": "available_for_work: true",
     "terminal.stack": "$ stack --top 3",
-    "terminal.stackOut": "laravel · python · generative_ai",
+    "terminal.stackOut": "python · laravel · fastapi",
     "terminal.focus": "$ focus",
     "terminal.focusOut":
-      "fullstack · machine_learning · gen_ai · deep_learning",
+      "software_engineering · data_science · computer_vision",
 
     "about.eyebrow": "About Me",
-    "about.title": "Turning Ideas<br>Into Digital Solutions",
+    "about.title": "Software Engineering<br>and Data",
     "about.p1":
-      "I am <strong>Rian Pramudya Amanda</strong>, an Informatics student at Telkom University focused on <strong>Machine Learning</strong>, <strong>Full-stack Web Development</strong>, and <strong>Generative AI</strong> ecosystem.",
+      "I am <strong>Rian Pramudya Amanda</strong>, an <strong>Informatics graduate from Telkom University</strong> (2022–2026), with a GPA of <strong>3.49/4.00</strong> and a specialization in Data Science and Intelligent Systems (DSIS).",
     "about.p2":
-      "Committed to continuous learning and building innovative, efficient technology solutions with real impact.",
+      "I develop full-stack applications, system architectures, REST APIs, and analytics dashboards. On Astra, I led technical planning and development of asset tracking and a 3D container packing simulation.",
     "about.p3":
-      "Currently active as a <strong>FullStack Web Developer</strong> at Diskominfo Kabupaten Subang — building an integrated digital ecosystem for 60 government agencies.",
+      "From June to September 2025, I interned at <strong>Diskominfo, Subang Regency Government</strong>, leading development of a platform for 30 subdistricts, 30 agencies, and the regency portal. My undergraduate research developed <strong>YOLOv11-P2</strong> to detect and count acne lesions.",
 
     "timeline.work": "Work",
     "timeline.org": "Organization",
     "timeline.edu": "Education",
-    "timeline.job1.title": "FullStack Web Developer",
-    "timeline.job1.company": "Diskominfo Kabupaten Subang",
-    "timeline.job1.period": "Jun 2025 - Sep 2025",
+    "timeline.job1.title": "Full-Stack Web Developer Intern",
+    "timeline.job1.company": "Diskominfo, Subang Regency Government",
+    "timeline.job1.period": "June–September 2025",
     "timeline.job1.desc1":
-      "Building a large-scale integrated digital ecosystem architecture to support the digitalization program of Subang Regency Government",
+      "Led development of a Laravel 11 and Tailwind CSS platform for 30 subdistricts, 30 agencies, and the regency portal.",
     "timeline.job1.desc2":
-      "Developing a centralized platform that facilitates the creation and management of independent websites for 30 Districts and 30 OPDs",
+      "Designed a multi-tenant architecture and centralized CMS so each institution could manage its own content.",
     "timeline.job1.desc3":
-      "Optimizing public information accessibility through integration of responsive and efficient main district profile portal",
-    "timeline.org1.title": "Media Information & Communication",
-    "timeline.org1.company": "HIMA IF Telkom University",
+      "Developed full-stack components and integrated database-driven content with responsive public interfaces.",
+    "timeline.org1.title": "Information and Communication Media Staff",
+    "timeline.org1.company": "Informatics Student Association (HIMA IF), Telkom University",
     "timeline.org1.period": "2024 - 2026",
     "timeline.org1.desc1":
-      "Designing and managing HIMA IF social media visual content assets using Figma to maintain digital branding standards",
+      "Designed and managed visual content using Figma.",
     "timeline.org1.desc2":
-      "Managing digital visual identity of the organization to increase audience engagement and communication platform professionalism",
+      "Maintained consistent branding across the association’s digital communication channels.",
     "timeline.org1.desc3":
-      "Building strategic partnerships with internal and external parties to support the success of strategic work programs",
-    "timeline.edu1.title": "Bachelor of Informatics",
+      "Coordinated with internal and external stakeholders to support association programs and communication activities.",
+    "timeline.edu1.title": "Bachelor’s Degree in Informatics",
     "timeline.edu1.company": "Telkom University",
-    "timeline.edu1.period": "2022 - 2026 (Expected)",
+    "timeline.edu1.period": "2022–2026",
     "timeline.edu1.desc1":
-      "Maintaining high academic achievement standards with deep focus on Informatics and software development",
+      "GPA: 3.49/4.00.",
     "timeline.edu1.desc2":
-      "Proactively enhancing professional competence through mastery of cutting-edge technology (Laravel 11, Computer Vision)",
+      "Specialization: Data Science and Intelligent Systems (DSIS).",
     "timeline.edu1.desc3":
-      "Engaging in various practical projects to hone soft skills and adaptability in the technology industry",
+      "Undergraduate thesis: Automatic Detection and Counting System of Adolescent Acne Vulgaris Lesions on Facial Images Using YOLOv11 Object Detection Model.",
 
     "skills.eyebrow": "Skills",
     "skills.title": "Tech Stack",
@@ -473,7 +542,7 @@ export const dictionary = {
     "projects.title": "Featured Projects",
     "projects.pageTitle": "My Featured Projects",
     "projects.subtitle":
-      "A collection of best projects covering full-stack web development, machine learning, and computer vision. Each project is a result of full dedication to innovative solutions.",
+      "Web development, data analytics, recommendation systems, and object detection projects, including my YOLOv11-P2 undergraduate research.",
     "projects.featured": "Featured",
     "projects.viewGithub": "View on GitHub →",
     "projects.viewGithubShort": "GitHub →",
@@ -484,30 +553,30 @@ export const dictionary = {
     "projects.category.fullstack": "Full-Stack Web Development",
     "projects.category.ml": "Machine Learning / Data Science",
     "projects.category.cv": "Machine Learning / Computer Vision",
-    "project1.title": "Subang Government Website — 60 Agencies",
+    "project1.title": "Subang Regency Government Web Platform",
     "project1.desc":
-      "Large-scale integrated government portal serving 60 agencies using Laravel 11 and Tailwind CSS, with Generative AI integration for development acceleration.",
+      "A Laravel 11 and Tailwind CSS platform for 30 subdistricts, 30 government agencies, and the regency portal, with a centralized CMS.",
     "project1.longDesc":
-      "Leading the development of a large-scale integrated government portal architecture serving 60 agencies (30 District websites and 30 OPD websites) using Laravel 11 and Tailwind CSS.",
+      "As a Full-Stack Web Developer Intern at Diskominfo, Subang Regency Government (June–September 2025), I led development of an integrated government web platform. I designed a multi-tenant architecture and centralized CMS for independent content management by each institution, and integrated database-driven content with responsive public interfaces.",
     "project1.highlight1":
-      "Integrated portal architecture for 60 government agencies",
+      "30 subdistricts and 30 government agencies",
     "project1.highlight2":
-      "30 District websites + 30 OPD websites in one ecosystem",
+      "Central Subang Regency portal",
     "project1.highlight3":
-      "Generative AI integration for development acceleration",
-    "project1.highlight4": "Government-standard security system",
+      "Multi-tenant architecture",
+    "project1.highlight4": "Centralized CMS with independent content management per institution",
     "project1.highlight5":
-      "Responsive and intuitive UI/UX for the wider community",
-    "project2.title": "Astra Logistic & Asset Tracking System",
+      "Database-driven content and responsive public interfaces",
+    "project2.title": "Astra Logistics & Asset Tracking System",
     "project2.desc":
-      "Logistics management system with high-performance RESTful API backend, interactive 3D Three.js simulation, and real-time analytics dashboard using SvelteKit.",
+      "Asset management and logistics tracking with REST APIs, a SvelteKit operational dashboard, and a 3D container simulation.",
     "project2.longDesc":
-      "Developing a high-performance RESTful API backend architecture using FastAPI and SQLAlchemy (PostgreSQL) for millions of asset logistics data management.",
-    "project2.highlight1": "High-performance RESTful API backend with FastAPI",
-    "project2.highlight2": "Interactive 3D simulation using Three.js",
-    "project2.highlight3": "Millions of asset logistics data management",
-    "project2.highlight4": "Real-time asset movement status tracking",
-    "project2.highlight5": "Real-time analytics dashboard with SvelteKit",
+      "As Project Lead & Full-Stack Software Engineer, I led technical planning, architecture, design system decisions, implementation direction, and team coordination. I built REST APIs with FastAPI, SQLAlchemy, and PostgreSQL, a SvelteKit dashboard for operational KPIs, and a Three.js container packing simulation.",
+    "project2.highlight1": "Project Lead: architecture, technical planning, and team coordination",
+    "project2.highlight2": "REST APIs: FastAPI, SQLAlchemy, and PostgreSQL",
+    "project2.highlight3": "Asset management, logistics tracking, and activity history",
+    "project2.highlight4": "SvelteKit dashboard: KPIs, deliveries, container utilization, and anomalies",
+    "project2.highlight5": "Three.js 3D container packing simulation",
     "project3.title": "Dompet Rantau",
     "project3.desc":
       "Digital financial management system with cash flow tracking, multi-pocket allocation system, and automatic bill calculator for migrant students.",
@@ -516,52 +585,52 @@ export const dictionary = {
     "project3.highlight1": "Cash flow income & expense tracking",
     "project3.highlight2": "Multi-pocket allocation system (pocket system)",
     "project3.highlight3": "Automatic bill calculator",
-    "project3.highlight4": "Comprehensive financial reports in PDF format",
+    "project3.highlight4": "Financial reports in PDF format",
     "project3.highlight5": "Design tailored for migrant students",
     "project4.title": "Personal Portfolio with Custom CMS",
     "project4.desc":
-      "Dynamic personal branding platform integrated with custom CMS using Laravel 11 and Tailwind CSS, equipped with Admin Panel and automatic document generator.",
+      "A Laravel 11 and Tailwind CSS portfolio with a CMS, admin panel, and PDF document generation.",
     "project4.longDesc":
-      "Designing a dynamic personal branding platform integrated with a custom Content Management System (CMS) using Laravel 11 and Tailwind CSS.",
-    "project4.highlight1": "Custom CMS for real-time content management",
+      "Developed a portfolio CMS for managing content, with an admin panel and generators for CVs and cover letters in PDF format.",
+    "project4.highlight1": "CMS for content management",
     "project4.highlight2": "Complete Admin Panel with inbox system",
     "project4.highlight3": "Automatic CV generator (ATS & Creative format)",
     "project4.highlight4": "Cover Letter generator in PDF format",
-    "project4.highlight5": "Dynamic personal branding",
-    "project5.title": "Amazon Electronics RecSys",
+    "project4.highlight5": "Profile and portfolio pages",
+    "project5.title": "Amazon Electronics Recommendation System",
     "project5.desc":
-      "Product recommendation system using Truncated SVD, K-Means clustering 10 profiles, and interactive Streamlit analytics dashboard.",
+      "Product recommendations from Amazon review data using Truncated SVD, K-Means, and in-cluster product popularity.",
     "project5.longDesc":
-      "Processing and cleaning large-scale Amazon product review datasets, implementing Truncated SVD to reduce user-item matrix dimensionality to 50 latent features to address data sparsity issues.",
+      "Processed Amazon review data, reduced the user-item matrix to 50 latent features with Truncated SVD, and grouped users into 10 interest clusters with K-Means. Evaluated in-cluster popularity recommendations using five-fold cross-validation, precision, recall, and F1-score. Built a Streamlit and Plotly dashboard for user segments, recommendations, and evaluation results.",
     "project5.highlight1":
-      "Truncated SVD for data sparsity dimensionality reduction",
+      "Truncated SVD: 50 latent features",
     "project5.highlight2": "K-Means clustering with 10 user interest profiles",
-    "project5.highlight3": "5-Fold Cross Validation for model evaluation",
+    "project5.highlight3": "Five-fold cross-validation: precision, recall, F1-score",
     "project5.highlight4":
       "Interactive analytics dashboard with Streamlit & Plotly",
     "project5.highlight5": "Cluster-based popularity product recommendations",
-    "project6.title": "AcneScan — YOLOv11",
+    "project6.title": "YOLOv11-P2 — Acne Lesion Detection and Counting",
     "project6.desc":
-      "Acne lesion detection system based on YOLOv11 with SAHI technique for high-resolution images and intuitive Streamlit web interface.",
+      "Undergraduate research with a P2 head for small-object detection: 59.7% mAP@0.5 and a counting MAE of 3.49 lesions per image.",
     "project6.longDesc":
-      "Building an end-to-end object detection pipeline using YOLOv11m for active acne lesion classification with accurate precision.",
-    "project6.highlight1": "End-to-end object detection pipeline with YOLOv11m",
+      "Extended YOLOv11 with a high-resolution P2 detection head for seven morphological acne lesion categories. The training pipeline covered 1,052 facial images, preprocessing, density-aware stratified splitting, augmentation, and progressive training with layer freezing and learning rate scheduling. Architecture and optimizer experiments achieved 59.7% mAP@0.5 and a counting MAE of 3.49 lesions per image.",
+    "project6.highlight1": "High-resolution P2 head for small objects",
     "project6.highlight2":
-      "SAHI technique for small object detection on high-resolution images",
-    "project6.highlight3": "Streamlit web interface for non-technical users",
-    "project6.highlight4": "SQLite storage system for metadata and statistics",
-    "project6.highlight5": "Hyperparameter optimization and image augmentation",
+      "Seven morphological acne lesion categories",
+    "project6.highlight3": "1,052 facial images and density-aware stratified splitting",
+    "project6.highlight4": "Progressive training, layer freezing, and learning rate scheduling",
+    "project6.highlight5": "59.7% mAP@0.5; MAE of 3.49 lesions per image",
 
     "contact.eyebrow": "Contact",
     "contact.title": "Let's Collaborate",
     "contact.pageTitle": "Let's Collaborate Together",
     "contact.desc":
-      "Have an interesting project idea or want to discuss technology? I am open for collaboration, freelance, and other valuable opportunities.",
+      "Contact me to discuss software development, data projects, or job opportunities.",
     "contact.email": "Email",
     "contact.linkedin": "LinkedIn",
     "contact.github": "GitHub",
-    "contact.response": "Response Time",
-    "contact.responseTime": "Usually 1–2 business days",
+    "contact.response": "Contact Channel",
+    "contact.responseTime": "Email",
     "contact.copy": "Copy",
     "contact.copied": "Copied!",
     "contact.nameLabel": "Full Name",
@@ -577,8 +646,8 @@ export const dictionary = {
     "contact.successDesc":
       "Thank you for contacting me. I will reply as soon as possible.",
     "contact.sendAnother": "Send Another Message",
-    "contact.responseTitle": "Quick Response",
-    "contact.responseDesc": "Usually reply within 1-2 days",
+    "contact.responseTitle": "Project Inquiries",
+    "contact.responseDesc": "Send the details of your inquiry by email.",
     "contact.sending": "Sending...",
     "contact.error.emptyName": "Name cannot be empty or whitespace only.",
     "contact.error.emptyMessage": "Message cannot be empty or whitespace only.",
@@ -595,7 +664,7 @@ export const dictionary = {
     "footer.ctaLine1": "Let's Build",
     "footer.ctaHighlight": "Your Ideas",
     "footer.ctaDesc":
-      "Have an interesting project? I am ready to collaborate to build impactful solutions.",
+      "Open to discussing software development, data analytics, and AI.",
     "footer.ctaButton": "Start Discussion",
     "footer.viewGithub": "View GitHub",
     "footer.navigation": "Navigation",
@@ -603,7 +672,7 @@ export const dictionary = {
     // NEW: Footer Ekstra
     "footer.status": "SYS_STATE / OPEN_TO_WORK",
     "footer.brandDesc":
-      "Informatics student at Telkom University focusing on Full-stack Web Development, Machine Learning, and Generative AI. Building innovative and efficient technology solutions.",
+      "Informatics graduate from Telkom University. I develop full-stack software, analytics dashboards, and computer vision models.",
     "footer.timeLabel": "SYS_TIME:",
 
     "availability.available": "Available for work",

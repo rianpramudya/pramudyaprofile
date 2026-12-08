@@ -125,11 +125,11 @@ export default function Contact() {
   const handleCopyPhone = async (e) => {
     e.preventDefault();
     try {
-      await navigator.clipboard.writeText("0851-2111-1260");
+      await navigator.clipboard.writeText("0812-2452-7976");
       setCopiedPhone(true);
       setTimeout(() => setCopiedPhone(false), 2000);
       window.open(
-        "https://wa.me/6285121111260",
+        "https://wa.me/6281224527976",
         "_blank",
         "noopener,noreferrer",
       );
@@ -323,7 +323,7 @@ export default function Contact() {
 
                 {/* Phone / WhatsApp */}
                 <a
-                  href="https://wa.me/6285121111260"
+                  href="https://wa.me/6281224527976"
                   onClick={handleCopyPhone}
                   className="group relative flex flex-col text-left focus:outline-none w-fit"
                 >
@@ -344,7 +344,7 @@ export default function Contact() {
                     </span>
                   </span>
                   <span className="font-['Syne','Inter','Helvetica_Neue',sans-serif] text-xl sm:text-2xl font-bold text-[var(--t1)] group-hover:text-[var(--v)] transition-colors relative inline-flex items-center gap-2">
-                    +62 851-2111-1260
+                    +62 812-2452-7976
                     <svg
                       width="18"
                       height="18"

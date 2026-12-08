@@ -15,7 +15,7 @@ interface Props {
 const {
   title = site.title,
   description = site.description,
-  ogImage = "/og-image.jpg",
+  ogImage = `${site.url}/SelfPhoto.jpeg`,
   noIndex = false,
   class: className = "",
   minimal = false,
@@ -34,8 +34,8 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || site.url);
     <meta name="theme-color" content="#0a0f0e" id="themeMeta" />
 
     <!-- Hreflang for SEO -->
-    <link rel="alternate" hreflang="id" href="https://rianpramudya.dev/?lang=id" />
-    <link rel="alternate" hreflang="en" href="https://rianpramudya.dev/?lang=en" />
+    <link rel="alternate" hreflang="id" href="https://rianpramudya.github.io/pramudyaprofile/?lang=id" />
+    <link rel="alternate" hreflang="en" href="https://rianpramudya.github.io/pramudyaprofile/?lang=en" />
 
     <link
       rel="stylesheet"

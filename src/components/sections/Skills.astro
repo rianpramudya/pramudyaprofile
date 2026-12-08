@@ -19,6 +19,7 @@ function ts(key: string): string {
 }
 
 function getLevelKey(level: number): string {
+  if (level === 0) return "skills.lvl.unrated";
   if (level >= 90) return "skills.lvl.expert";
   if (level >= 80) return "skills.lvl.advanced";
   if (level >= 70) return "skills.lvl.proficient";
@@ -167,7 +168,7 @@ const showLessLabel = ts("skills.showLess");
                   />
                 </svg>
                 <div class="absolute inset-0 flex items-center justify-center font-mono text-[0.55rem] text-[var(--t2)] group-hover:text-[var(--v)] transition-colors">
-                  {skill.level}%
+                  {skill.level === 0 ? "—" : `${skill.level}%`}
                 </div>
               </div>
 

@@ -8,9 +8,9 @@ export const projects: Project[] = [
     titleKey: 'project1.title',
     descKey: 'project1.desc',
     longDescKey: 'project1.longDesc',
-    tags: ['Laravel 11', 'Tailwind CSS', 'Generative AI', 'Full-Stack'],
+    tags: ['Laravel 11', 'Tailwind CSS', 'Multi-tenant CMS', 'Full-Stack'],
     categoryKey: 'projects.category.fullstack',
-    techStack: ['Laravel 11', 'Tailwind CSS', 'PHP', 'MySQL', 'Generative AI', 'REST API'],
+    techStack: ['Laravel 11', 'Tailwind CSS', 'PHP', 'MySQL', 'Multi-tenant CMS', 'REST API'],
     year: '2025',
     featured: true,
     githubUrl: 'https://github.com/rianpramudya/WebsiteKabupatenSubang',
@@ -165,15 +165,15 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: 'acnescan-yolo',
+    slug: 'yolov11-p2-research',
     icon: 'devicon-pytorch-plain colored',
     titleKey: 'project6.title',
     descKey: 'project6.desc',
     longDescKey: 'project6.longDesc',
-    tags: ['YOLOv11', 'Computer Vision', 'SAHI', 'Streamlit', 'Deep Learning'],
-    categoryKey: 'projects.category.cv',
-    techStack: ['Python', 'YOLOv11', 'SAHI', 'Streamlit', 'SQLite', 'OpenCV'],
-    year: '2024',
+    tags: ['YOLOv11-P2', 'PyTorch', 'Computer Vision', 'Deep Learning'],
+    categoryKey: 'projects.category.research',
+    techStack: ['Python', 'PyTorch', 'Ultralytics YOLO', 'YOLOv11-P2'],
+    year: '',
     featured: true,
     githubUrl: 'https://github.com/rianpramudya/AcneScan',
     image: '/AcneScan.jpeg',
@@ -193,6 +193,41 @@ export const projects: Project[] = [
       'project6.highlight5',
     ],
   },
+  {
+    "slug": "idx-stock-dashboard",
+    "icon": "devicon-nextjs-plain",
+    "titleKey": "project7.title",
+    "descKey": "project7.desc",
+    "longDescKey": "project7.longDesc",
+    "tags": [
+      "Next.js",
+      "TypeScript",
+      "Chart.js",
+      "Data Analytics"
+    ],
+    "categoryKey": "projects.category.analytics",
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Chart.js",
+      "Yahoo Finance",
+      "Vercel"
+    ],
+    "year": "",
+    "featured": true,
+    "githubUrl": "",
+    "image": "",
+    "images": [],
+    "highlightKeys": [
+      "project7.highlight1",
+      "project7.highlight2",
+      "project7.highlight3",
+      "project7.highlight4",
+      "project7.highlight5"
+    ]
+  },
+
 ];
 
 export function getFeaturedProjects(): Project[] {

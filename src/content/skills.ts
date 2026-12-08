@@ -1,186 +1,236 @@
 // src/content/skills.ts
 import type { Skill, Experience } from "@/types";
 
+// A level of 0 marks a CV skill that has not been rated. Existing ratings are retained.
 export const skills: Skill[] = [
-  // Backend
   {
-    name: "Laravel",
-    icon: "devicon-laravel-plain colored",
-    level: 95,
-    category: "backend",
+    "name": "Laravel",
+    "icon": "devicon-laravel-plain colored",
+    "level": 95,
+    "category": "backend"
   },
   {
-    name: "PHP",
-    icon: "devicon-php-plain colored",
-    level: 90,
-    category: "backend",
+    "name": "PHP",
+    "icon": "devicon-php-plain colored",
+    "level": 90,
+    "category": "backend"
   },
   {
-    name: "GoLang",
-    icon: "devicon-go-plain colored",
-    level: 75,
-    category: "backend",
+    "name": "Go",
+    "icon": "devicon-go-plain colored",
+    "level": 75,
+    "category": "backend"
   },
   {
-    name: "Python",
-    icon: "devicon-python-plain colored",
-    level: 90,
-    category: "backend",
+    "name": "Python",
+    "icon": "devicon-python-plain colored",
+    "level": 90,
+    "category": "backend"
   },
   {
-    name: "MySQL / Database",
-    icon: "devicon-mysql-plain colored",
-    level: 88,
-    category: "backend",
+    "name": "MySQL",
+    "icon": "devicon-mysql-plain colored",
+    "level": 88,
+    "category": "backend"
   },
   {
-    name: "REST API",
-    icon: "devicon-fastapi-plain colored",
-    level: 92,
-    category: "backend",
+    "name": "REST API",
+    "icon": "devicon-fastapi-plain colored",
+    "level": 92,
+    "category": "backend"
   },
   {
-    name: "FastAPI",
-    icon: "devicon-fastapi-plain colored",
-    level: 80,
-    category: "backend",
+    "name": "FastAPI",
+    "icon": "devicon-fastapi-plain colored",
+    "level": 80,
+    "category": "backend"
   },
   {
-    name: "PostgreSQL",
-    icon: "devicon-postgresql-plain colored",
-    level: 78,
-    category: "backend",
-  },
-  // Frontend
-  {
-    name: "Tailwind CSS",
-    icon: "devicon-tailwindcss-plain colored",
-    level: 95,
-    category: "frontend",
+    "name": "PostgreSQL",
+    "icon": "devicon-postgresql-plain colored",
+    "level": 78,
+    "category": "backend"
   },
   {
-    name: "HTML5 & CSS3",
-    icon: "devicon-html5-plain colored",
-    level: 95,
-    category: "frontend",
+    "name": "SQL",
+    "icon": "devicon-azuresqldatabase-plain colored",
+    "level": 0,
+    "category": "backend"
   },
   {
-    name: "Blade Template",
-    icon: "devicon-laravel-plain colored",
-    level: 90,
-    category: "frontend",
+    "name": "SQLite",
+    "icon": "devicon-sqlite-plain colored",
+    "level": 0,
+    "category": "backend"
   },
   {
-    name: "JavaScript",
-    icon: "devicon-javascript-plain colored",
-    level: 92,
-    category: "frontend",
+    "name": "SQLAlchemy",
+    "icon": "devicon-sqlalchemy-plain",
+    "level": 0,
+    "category": "backend"
   },
   {
-    name: "Alpine.js",
-    icon: "devicon-alpinejs-plain colored",
-    level: 82,
-    category: "frontend",
+    "name": "Tailwind CSS",
+    "icon": "devicon-tailwindcss-plain colored",
+    "level": 95,
+    "category": "frontend"
   },
   {
-    name: "SvelteKit",
-    icon: "devicon-svelte-plain colored",
-    level: 75,
-    category: "frontend",
+    "name": "HTML5 & CSS3",
+    "icon": "devicon-html5-plain colored",
+    "level": 95,
+    "category": "frontend"
   },
   {
-    name: "Three.js",
-    icon: "devicon-threejs-original",
-    level: 70,
-    category: "frontend",
+    "name": "JavaScript",
+    "icon": "devicon-javascript-plain colored",
+    "level": 92,
+    "category": "frontend"
   },
   {
-    name: "Streamlit",
-    icon: "devicon-python-plain colored",
-    level: 80,
-    category: "frontend",
-  },
-  // AI/ML
-  {
-    name: "Machine Learning",
-    icon: "devicon-tensorflow-original colored",
-    level: 85,
-    category: "ai-ml",
+    "name": "SvelteKit",
+    "icon": "devicon-svelte-plain colored",
+    "level": 75,
+    "category": "frontend"
   },
   {
-    name: "Computer Vision",
-    icon: "devicon-opencv-plain colored",
-    level: 82,
-    category: "ai-ml",
+    "name": "Three.js",
+    "icon": "devicon-threejs-original",
+    "level": 70,
+    "category": "frontend"
   },
   {
-    name: "YOLO",
-    icon: "devicon-pytorch-plain colored",
-    level: 80,
-    category: "ai-ml",
+    "name": "Streamlit",
+    "icon": "devicon-python-plain colored",
+    "level": 80,
+    "category": "frontend"
   },
   {
-    name: "Generative AI",
-    icon: "devicon-python-plain colored",
-    level: 88,
-    category: "ai-ml",
+    "name": "Next.js",
+    "icon": "devicon-nextjs-plain",
+    "level": 0,
+    "category": "frontend"
   },
   {
-    name: "Data Science",
-    icon: "devicon-pandas-plain colored",
-    level: 78,
-    category: "ai-ml",
-  },
-  // Tools
-  {
-    name: "Git & GitHub",
-    icon: "devicon-git-plain colored",
-    level: 92,
-    category: "tools",
+    "name": "TypeScript",
+    "icon": "devicon-typescript-plain colored",
+    "level": 0,
+    "category": "frontend"
   },
   {
-    name: "VS Code",
-    icon: "devicon-vscode-plain colored",
-    level: 95,
-    category: "tools",
+    "name": "Chart.js",
+    "icon": "devicon-chartjs-plain colored",
+    "level": 0,
+    "category": "frontend"
   },
   {
-    name: "Composer",
-    icon: "devicon-composer-plain colored",
-    level: 88,
-    category: "tools",
+    "name": "Plotly",
+    "icon": "devicon-plotly-plain colored",
+    "level": 0,
+    "category": "frontend"
   },
   {
-    name: "Procreate",
-    icon: "devicon-figma-plain colored",
-    level: 75,
-    category: "tools",
-  },
-  // Design
-  {
-    name: "Figma",
-    icon: "devicon-figma-plain colored",
-    level: 90,
-    category: "design",
+    "name": "Machine Learning",
+    "icon": "devicon-tensorflow-original colored",
+    "level": 85,
+    "category": "ai-ml"
   },
   {
-    name: "Responsive Design",
-    icon: "devicon-css3-plain colored",
-    level: 92,
-    category: "design",
+    "name": "Computer Vision",
+    "icon": "devicon-opencv-plain colored",
+    "level": 82,
+    "category": "ai-ml"
   },
   {
-    name: "Web Layout",
-    icon: "devicon-html5-plain colored",
-    level: 90,
-    category: "design",
+    "name": "Ultralytics YOLO",
+    "icon": "devicon-pytorch-plain colored",
+    "level": 80,
+    "category": "ai-ml"
   },
   {
-    name: "UI/UX Basic",
-    icon: "devicon-figma-plain colored",
-    level: 85,
-    category: "design",
+    "name": "Data Science",
+    "icon": "devicon-pandas-plain colored",
+    "level": 78,
+    "category": "ai-ml"
   },
+  {
+    "name": "PyTorch",
+    "icon": "devicon-pytorch-plain colored",
+    "level": 0,
+    "category": "ai-ml"
+  },
+  {
+    "name": "scikit-learn",
+    "icon": "devicon-scikitlearn-plain colored",
+    "level": 0,
+    "category": "ai-ml"
+  },
+  {
+    "name": "Deep Learning",
+    "icon": "devicon-python-plain colored",
+    "level": 0,
+    "category": "ai-ml"
+  },
+  {
+    "name": "Object Detection",
+    "icon": "devicon-python-plain colored",
+    "level": 0,
+    "category": "ai-ml"
+  },
+  {
+    "name": "Data Preprocessing",
+    "icon": "devicon-python-plain colored",
+    "level": 0,
+    "category": "ai-ml"
+  },
+  {
+    "name": "Dimensionality Reduction",
+    "icon": "devicon-python-plain colored",
+    "level": 0,
+    "category": "ai-ml"
+  },
+  {
+    "name": "Clustering",
+    "icon": "devicon-python-plain colored",
+    "level": 0,
+    "category": "ai-ml"
+  },
+  {
+    "name": "Model Training & Evaluation",
+    "icon": "devicon-python-plain colored",
+    "level": 0,
+    "category": "ai-ml"
+  },
+  {
+    "name": "Git & GitHub",
+    "icon": "devicon-git-plain colored",
+    "level": 92,
+    "category": "tools"
+  },
+  {
+    "name": "Microsoft Office",
+    "icon": "devicon-windows11-original colored",
+    "level": 0,
+    "category": "tools"
+  },
+  {
+    "name": "System Architecture",
+    "icon": "devicon-fastapi-plain colored",
+    "level": 0,
+    "category": "tools"
+  },
+  {
+    "name": "Multi-tenant CMS",
+    "icon": "devicon-laravel-plain colored",
+    "level": 0,
+    "category": "tools"
+  },
+  {
+    "name": "Figma",
+    "icon": "devicon-figma-plain colored",
+    "level": 90,
+    "category": "design"
+  }
 ];
 
 // Experience keys untuk i18n — description diambil dari dictionary via key
@@ -218,6 +268,28 @@ export const experiences: Experience[] = [
       "timeline.edu1.desc3",
     ],
   },
+  {
+    "type": "education",
+    "titleKey": "timeline.training1.title",
+    "companyKey": "timeline.training1.company",
+    "periodKey": "timeline.training1.period",
+    "descKeys": [
+      "timeline.training1.desc1",
+      "timeline.training1.desc2",
+      "timeline.training1.desc3"
+    ]
+  },
+  {
+    "type": "education",
+    "titleKey": "timeline.language1.title",
+    "companyKey": "timeline.language1.company",
+    "periodKey": "timeline.language1.period",
+    "descKeys": [
+      "timeline.language1.desc1",
+      "timeline.language1.desc2"
+    ]
+  },
+
 ];
 
 // Skill categories dengan i18n keys
