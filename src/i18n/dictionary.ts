@@ -1,5 +1,14 @@
 export const dictionary = {
   id: {
+    "layout.menu": "Navigasi",
+    "layout.openMenu": "Buka menu navigasi",
+    "layout.closeMenu": "Tutup menu navigasi",
+    "layout.language": "Bahasa",
+    "layout.theme": "Tampilan",
+    "layout.light": "Mode terang",
+    "layout.dark": "Mode gelap",
+    "layout.cv": "Akses CV",
+    "footer.backTop": "Kembali ke atas",
     "about.heading.first": "REKAYASA PERANGKAT LUNAK",
     "about.heading.second": "DAN DATA",
     "about.intro": "Saya <strong>Rian Pramudya Amanda</strong>, lulusan Informatika <strong>Telkom University</strong> dengan peminatan Data Science and Intelligent Systems.",
@@ -368,6 +377,15 @@ export const dictionary = {
   },
 
   en: {
+    "layout.menu": "Navigation",
+    "layout.openMenu": "Open navigation menu",
+    "layout.closeMenu": "Close navigation menu",
+    "layout.language": "Language",
+    "layout.theme": "Appearance",
+    "layout.light": "Light mode",
+    "layout.dark": "Dark mode",
+    "layout.cv": "Access CV",
+    "footer.backTop": "Back to top",
     "about.heading.first": "SOFTWARE ENGINEERING",
     "about.heading.second": "AND DATA",
     "about.intro": "I am <strong>Rian Pramudya Amanda</strong>, an Informatics graduate from <strong>Telkom University</strong>, specializing in Data Science and Intelligent Systems.",

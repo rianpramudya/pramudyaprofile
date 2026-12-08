@@ -49,6 +49,19 @@ function typeKey(titleKey: string, type: string): string {
 
     <div class="about-layout">
       <div class="bio rv">
+        <figure class="formal-portrait">
+          <div class="portrait-frame">
+            <img
+              src={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/formal-portrait.jpg`}
+              alt="Rian Pramudya Amanda"
+              width="835"
+              height="1253"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <figcaption>Rian Pramudya Amanda</figcaption>
+        </figure>
         <p data-i18n-html="about.intro" set:html={ts("about.intro")} />
         <p data-i18n="about.focus">{ts("about.focus")}</p>
         <a class="projects-link" href="#projects" data-i18n="about.projectsLink">{ts("about.projectsLink")}</a>
@@ -148,6 +161,14 @@ function typeKey(titleKey: string, type: string): string {
   .sec-h:hover .sec-h-line2 { -webkit-text-stroke-color: var(--v); opacity: 1; transform: translateX(8px); }
   .about-layout { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 2fr); gap: clamp(2.5rem, 5vw, 5rem); align-items: start; }
   .bio { padding-top: 0.4rem; }
+  .formal-portrait { width: 100%; max-width: 252px; margin: 0 0 1.75rem; }
+  .portrait-frame { position: relative; padding: 7px; background: var(--bg-2); border: 1px solid var(--border); border-radius: 2px; }
+  .portrait-frame::before, .portrait-frame::after { content: ""; position: absolute; width: 19px; height: 19px; border-color: var(--v); border-style: solid; pointer-events: none; z-index: 1; }
+  .portrait-frame::before { top: -1px; left: -1px; border-width: 1px 0 0 1px; }
+  .portrait-frame::after { right: -1px; bottom: -1px; border-width: 0 1px 1px 0; }
+  .portrait-frame img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; }
+  .formal-portrait figcaption { padding-top: 0.75rem; color: var(--t2); font-family: "JetBrains Mono", monospace; font-size: 0.6rem; line-height: 1.7; letter-spacing: 0.08em; text-transform: uppercase; }
+
   .bio p { font-size: 0.95rem; line-height: 1.85; font-weight: 300; color: var(--t2); margin: 0 0 1.5rem; }
   .bio p :global(strong) { color: var(--t1); font-weight: 500; }
   .projects-link {
@@ -204,11 +225,13 @@ function typeKey(titleKey: string, type: string): string {
   @media (max-width: 900px) {
     .about-layout { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
     .bio { max-width: 38rem; }
+    .formal-portrait { max-width: 240px; }
     .section-header { margin-bottom: 3rem; }
   }
   @media (max-width: 600px) {
     .about-section { padding: 5rem 1.2rem; }
     .sec-h { font-size: clamp(1.8rem, 7.3vw, 2.8rem); line-height: 1; }
+    .formal-portrait { margin-inline: auto; }
     .about-tabs { gap: 0; justify-content: space-between; }
     .about-tabs button { font-size: 0.65rem; letter-spacing: 0.04em; padding: 0 0.15rem 0.9rem; }
     .about-panel { padding-top: 1.3rem; }
