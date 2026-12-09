@@ -217,8 +217,17 @@ export const projects: Project[] = [
     "year": "",
     "featured": true,
     "githubUrl": "",
-    "image": "",
-    "images": [],
+    "image": "/IDXDashboard.png",
+    "images": [
+      "/IDXDashboard.png",
+      "/IDXDashboard-2.png",
+      "/IDXDashboard-3.png",
+      "/IDXDashboard-4.png",
+      "/IDXDashboard-5.png",
+      "/IDXDashboard-6.png",
+      "/IDXDashboard-7.png",
+      "/IDXDashboard-8.png"
+    ],
     "highlightKeys": [
       "project7.highlight1",
       "project7.highlight2",
